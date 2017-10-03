@@ -12,6 +12,7 @@ The documentation is a little lacking right now, but we put some tutorials, samp
 * [Basic Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Basic-Tutorial)
 * [Simple Library Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Simple-Library-Tutorial)
 * [Custom Fragments and Targets Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Custom-Targets)
+* [.NET Projects Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/.NET-Projects-Tutorial)
 
 ### Documentation
 * [Introduction](https://github.com/ubisoftinc/Sharpmake/blob/master/Intro.md)
