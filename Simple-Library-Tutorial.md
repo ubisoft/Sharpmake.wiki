@@ -154,7 +154,7 @@ Create the project that will represent the library in the code base.
 ``` csharp
 // The library project.
 [Generate]
-class LibrarySimpleLibraryProject : CommonSimpleLibraryProject
+class LibrarySimpleLibraryProject : BaseSimpleLibraryProject
 {
     public LibrarySimpleLibraryProject()
     {
@@ -232,9 +232,9 @@ We also need a project for the executable.
 ``` csharp
 // The executable that consumes the library.
 [Generate]
-class ExecutableBaseSimpleLibraryProject : CommonSimpleLibraryProject
+class ExecutableSimpleLibraryProject : BaseSimpleLibraryProject
 {
-    public ExecutableBaseSimpleLibraryProject()
+    public ExecutableSimpleLibraryProject()
     {
         Name = "SimpleLibrary.Executable";
         SourceRootPath = @"[project.SharpmakeCsPath]/executable";
@@ -284,7 +284,7 @@ class SimpleLibrarySolution : Solution
         // has a dependency to the library, Sharpmake can automatically figures
         // out that it should add the library to the solution too, so the
         // second line is not actually needed.
-        conf.AddProject<ExecutableBaseSimpleLibraryProject>(target);
+        conf.AddProject<ExecutableSimpleLibraryProject>(target);
         conf.AddProject<LibrarySimpleLibraryProject>(target);
     }
 
