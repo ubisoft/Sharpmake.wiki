@@ -230,7 +230,7 @@ which is used to fill the solution with projects at configuration time.
 Finally, we also need a static main function, which is generally called
 `SharpmakeMain`, is decorated with the `[Main]` attribute and takes a
 `Sharpmake.Arguments` as it's only argument. We put it in its own static class,
-but it can actually be anywhere as long as it's public and static.
+but it can actually be anywhere as long as it's public and static (and its container is too).
 ``` csharp
 public static class Main
 {
