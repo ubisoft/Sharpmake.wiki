@@ -23,7 +23,7 @@ them in an empty folder:
 * *Sharpmake.dll*
 * *Sharpmake.Generator.dll*
 * *Sharpmake.CommonPlatforms.dll*
-
+* *Microsoft.VisualStudio.Setup.Configuration.Interop.dll*
 
 ## The Sample Code
 In that same folder, create the file *main.cpp* and paste the C++ code below
@@ -253,8 +253,7 @@ Your directory should look like this:
 * *Sharpmake.CommonPlatforms.dll*
 * *Sharpmake.dll*
 * *Sharpmake.Generators.dll*
-* *SimpleNuGet*
-
+* *Microsoft.VisualStudio.Setup.Configuration.Interop.dll*
 
 
 ## Running Sharpmake
