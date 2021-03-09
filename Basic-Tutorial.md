@@ -234,12 +234,12 @@ but it can actually be anywhere as long as it's public and static (and its conta
 ``` csharp
 public static class Main
 {
-    [Main]
-    public static void SharpmakeMain(Arguments sharpmakeArgs)
+    [Sharpmake.Main]
+    public static void SharpmakeMain(Sharpmake.Arguments arguments)
     {
         // Tells Sharpmake to generate the solution described by
         // BasicsSolution.
-        sharpmakeArgs.Generate<BasicsSolution>();
+        arguments.Generate<BasicsSolution>();
     }
 }
 ```
@@ -259,7 +259,7 @@ Your directory should look like this:
 ## Running Sharpmake
 Time to run Sharpmake! Open a terminal and type this command.
 ``` bat
-Sharpmake.Application.exe /sources(@"main.sharpmake.cs")
+Sharpmake.Application.exe /sources('main.sharpmake.cs')
 ```
 
 You should now have a *generated* folder that contains a .sln and a .vcxproj.
