@@ -262,7 +262,7 @@ dependency to the library.
 ``` csharp
 // The solution. It contains both the executable and the library.
 [Generate]
-class SimpleLibrarySolution : Solution
+public class SimpleLibrarySolution : Solution
 {
     public SimpleLibrarySolution()
     {
@@ -287,13 +287,16 @@ class SimpleLibrarySolution : Solution
         conf.AddProject<ExecutableSimpleLibraryProject>(target);
         conf.AddProject<LibrarySimpleLibraryProject>(target);
     }
+}
 
-    [Main]
-    public static void SharpmakeMain(Arguments sharpmakeArgs)
+public static class Main
+{
+    [Sharpmake.Main]
+    public static void SharpmakeMain(Sharpmake.Arguments arguments)
     {
         // Tells Sharpmake to generate the solution described by
-        // BasicsSolution.
-        sharpmakeArgs.Generate<SimpleLibrarySolution>();
+        // SimpleLibrarySolution.
+        arguments.Generate<SimpleLibrarySolution>();
     }
 }
 ```
