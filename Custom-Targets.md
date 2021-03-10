@@ -180,7 +180,7 @@ class CustomTargetProject : Project
 
 // The solution definition.
 [Generate]
-class CustomTargetSolution : Solution
+public class CustomTargetSolution : Solution
 {
     public CustomTargetSolution()
         : base(typeof(CustomTarget))
@@ -201,11 +201,14 @@ class CustomTargetSolution : Solution
         conf.SolutionPath = @"[solution.SharpmakeCsPath]\generated";
         conf.AddProject<CustomTargetProject>(target);
     }
+}
 
-    [Main]
-    public static void SharpmakeMain(Arguments args)
+public static class Main
+{
+    [Sharpmake.Main]
+    public static void SharpmakeMain(Sharpmake.Arguments arguments)
     {
-        args.Generate<CustomTargetSolution>();
+        arguments.Generate<CustomTargetSolution>();
     }
 }
 ```
