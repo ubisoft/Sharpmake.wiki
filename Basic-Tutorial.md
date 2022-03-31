@@ -9,7 +9,8 @@ simple C++ project.
 The first step is to obtain Sharpmake if you have not already. You can always
 get the most recent version of Sharpmake on Ubisoft's GitHub repository at
 https://github.com/ubisoft/Sharpmake. Clone or download the repository
-and unpack it somewhere on your machine.
+and unpack it somewhere on your machine (you can also download prebuilt binaries
+from the release page https://github.com/ubisoft/Sharpmake/releases).
 
 Run bootstrap.bat (or bootstrap.sh if you're on Mac/Linux), and a Sharpmake.sln
 solution will be generated.
@@ -17,13 +18,8 @@ solution will be generated.
 Open Sharpmake.sln in Visual Studio and compile *Sharpmake.Application*.
 *Make sure to restore the nuget packages for the solution.*
 
-Then, in the output folder of the application, take the following binaries and copy
-them in an empty folder:
-* *Sharpmake.Application.exe*
-* *Sharpmake.dll*
-* *Sharpmake.Generator.dll*
-* *Sharpmake.CommonPlatforms.dll*
-* *Microsoft.VisualStudio.Setup.Configuration.Interop.dll*
+Then, take all the binaries from tmp/bin/release (or debug), and copy
+them in an empty folder.
 
 ## The Sample Code
 In that same folder, create the file *main.cpp* and paste the C++ code below
