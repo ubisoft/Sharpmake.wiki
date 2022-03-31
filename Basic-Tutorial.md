@@ -246,10 +246,7 @@ Your directory should look like this:
 * *main.cpp*
 * *main.sharpmake.cs*
 * *Sharpmake.Application.exe*
-* *Sharpmake.CommonPlatforms.dll*
-* *Sharpmake.dll*
-* *Sharpmake.Generators.dll*
-* *Microsoft.VisualStudio.Setup.Configuration.Interop.dll*
+* *** // a bunch of dll dependencies and subfolders sharpmake depends on
 
 
 ## Running Sharpmake
