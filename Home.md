@@ -9,14 +9,14 @@ Sharpmake has been in use at Ubisoft since 2011 and has been open sourced in Sep
 The documentation is a little lacking right now, but we put some tutorials, samples and references to help you get started.
 
 ### Tutorials
-* [Basic Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Basic-Tutorial)
-* [Simple Library Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Simple-Library-Tutorial)
-* [Custom Fragments and Targets Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Custom-Targets)
-* [.NET Projects Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/.NET-Projects-Tutorial)
+* [Basic Tutorial](https://github.com/ubisoft/Sharpmake/wiki/Basic-Tutorial)
+* [Simple Library Tutorial](https://github.com/ubisoft/Sharpmake/wiki/Simple-Library-Tutorial)
+* [Custom Fragments and Targets Tutorial](https://github.com/ubisoft/Sharpmake/wiki/Custom-Targets)
+* [.NET Projects Tutorial](https://github.com/ubisoft/Sharpmake/wiki/.NET-Projects-Tutorial)
 
 ### Documentation
-* [Introduction](https://github.com/ubisoftinc/Sharpmake/blob/master/Intro.md)
-* [Overview (Old, parts of it may be outdated)](https://github.com/ubisoftinc/Sharpmake/blob/master/docs/OVERVIEW.md)
+* [Introduction](https://github.com/ubisoft/Sharpmake/blob/main/Intro.md)
+* [Overview (Old, parts of it may be outdated)](https://github.com/ubisoft/Sharpmake/blob/main/docs/OVERVIEW.md)
 
 ### Samples
-Sharpmake comes with [samples](https://github.com/ubisoftinc/Sharpmake/tree/master/samples) in the repository.
+Sharpmake comes with [samples](https://github.com/ubisoft/Sharpmake/tree/main/samples) in the repository.
