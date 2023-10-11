@@ -71,7 +71,7 @@ using Sharpmake;
 
 // A fragment is a bit flag enumeration with the [Fragment] attribute on it.
 [Fragment, Flags]
-enum ErrorHandlingModes
+public enum ErrorHandlingModes
 {
     CppExceptions = 1,          // Use C++ exceptions.
     Abort = 2                   // Use abort().
@@ -90,7 +90,7 @@ choice to create a custom target.
 ``` cs
 // Create a custom target that allows the code to specify the error handling
 // mode, on top of other common fragments we care about.
-class CustomTarget : ITarget
+public class CustomTarget : ITarget
 {
     // DevEnv and Platform are mandatory on all targets so we define them.
     public DevEnv VisualStudioVersion;
@@ -118,7 +118,7 @@ list of fragments. The fragments are simple C# fields.
 ``` cs
 // The project definition.
 [Generate]
-class CustomTargetProject : Project
+public class CustomTargetProject : Project
 {
     // Projects and solutions that use a custom target (ie: that is not the
     // class Target) must pass the type of the target class it's going to be
